@@ -506,6 +506,12 @@ https://github.com/user-attachments/assets/5950956e-59ef-42be-b67b-ae1ac27bd604
 
 The standalone package includes third-party license notices.
 
+## Other Models
+
+Community model packages built for this runtime:
+
+- [Sulphur-3-ncnn](https://www.modelscope.cn/models/chentyjpm/Sulphur-3-ncnn) — the MiniMax-H3 ncnn model package with the full [SulphurAI/Sulphur-3](https://huggingface.co/SulphurAI/Sulphur-3) finetuned weights transplanted into the DiT cores. Drop-in replacement for `models/h3`; no code changes and no `--lora` needed.
+
 ## License
 
 Source code is licensed under Apache-2.0. [Project license](LICENSE)
